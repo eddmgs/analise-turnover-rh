@@ -152,18 +152,6 @@ IV        = Σ (%Saída − %Ficaram) × WOE
 ```
 
 
-## Conteúdo do repositório
 
-```
-├── dados/
-│   └── Base_RH.xlsx                      # base original (abas Metadados, Base e Planilha1)
-├── planilhas/
-│   └── Base_RH_Analise_Etapas1a6.xlsx    # análise completa, com fórmulas e gráficos
-├── scripts/
-│   ├── analise_etapas1a6.py              # gera a planilha de análise a partir da base
-│   └── gerar_graficos.py                 # gera as imagens deste README
-├── imagens/                              # gráficos usados abaixo
-└── requirements.txt
-```
 
 
