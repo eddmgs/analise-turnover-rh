@@ -44,20 +44,20 @@ Só 28% fazem hora extra. Será que esse grupo sai mais? E os mais novos de casa
 
 Cruzei cada variável com o turnover usando duas medidas complementares: o **V de Cramér**, que mede a intensidade da associação, e o **Information Value (IV)**, que mede o poder da variável de separar quem sai de quem fica. As variáveis numéricas foram agrupadas em faixas.
 
-| Variável | IV | Poder de separação 
-|---|---:|---|---:|
-| Faz hora extra | 0,40 | forte 
-| Ações da empresa | 0,32 | forte 
-| Faixa salarial | 0,30 | forte 
-| Tempo de empresa | 0,30 | forte 
-| Faixa etária | 0,27 | médio 
-| Estado civil | 0,22 | médio 
-| Frequência de viagens | 0,12 | médio 
-| Satisfação com o clima | 0,10 | fraco 
-| Equilíbrio de vida | 0,07 | fraco 
-| Distância do trabalho | 0,05 | fraco 
-| Formação | 0,02 | sem poder 
-| Gênero | 0,01 | sem poder 
+| Variável | IV | Poder de separação |
+|---|---:|---|
+| Faz hora extra | 0,40 | forte |
+| Ações da empresa | 0,32 | forte |
+| Faixa salarial | 0,30 | forte |
+| Tempo de empresa | 0,30 | forte |
+| Faixa etária | 0,27 | médio |
+| Estado civil | 0,22 | médio |
+| Frequência de viagens | 0,12 | médio |
+| Satisfação com o clima | 0,10 | fraco |
+| Equilíbrio de vida | 0,07 | fraco |
+| Distância do trabalho | 0,05 | fraco |
+| Formação | 0,02 | sem poder |
+| Gênero | 0,01 | sem poder |
 
 
 
